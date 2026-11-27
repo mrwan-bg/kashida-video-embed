@@ -12,7 +12,7 @@
   <a href="https://wordpress.org/plugins/kashida-video-embed/"><img src="https://img.shields.io/badge/WordPress-View%20Plugin-21759B?logo=wordpress&logoColor=white" alt="WordPress — View Plugin"></a>
   <a href="https://kashida.ly/wp-plugins/kashida-video-embed/"><img src="https://img.shields.io/badge/Kashida-View%20Plugin-6C4CF1" alt="Kashida — View Plugin"></a>
 </p>
-<p align="center"><strong>Version 1.4.25</strong> · <strong>WordPress 6.0+</strong> · <strong>PHP 7.4+</strong> · <strong>GPL-2.0-or-later</strong></p>
+<p align="center"><strong>Version 1.4.25</strong> · <strong>WordPress 6.0+ (tested with 7.2)</strong> · <strong>PHP 7.4+ (tested with 8.6)</strong> · <strong>GPL-2.0-or-later</strong></p>
 
 <p align="center">
   <a href="https://github.com/mrwan-bg/kashida-video-embed/releases">View all releases</a> ·
