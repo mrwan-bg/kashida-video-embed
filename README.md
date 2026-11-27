@@ -103,13 +103,10 @@ Suitable for educational websites, tutorials, news, reviews, portfolios, intervi
       <a href="screenshots/Kashida Video Embed Plugin Overview.png"><img src="screenshots/Kashida Video Embed Plugin Overview.png" alt="Kashida Video Embed overview" width="100%"></a>
       <br><strong>Plugin overview</strong>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <a href="screenshots/Kashida Plugin Support Showcase.png"><img src="screenshots/Kashida Plugin Support Showcase.png" alt="Kashida Video Embed help and support" width="100%"></a>
       <br><strong>Help and support</strong>
     </td>
-    <td width="50%" align="center"></td>
   </tr>
 </table>
 
