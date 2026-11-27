@@ -2,7 +2,7 @@
 Contributors: mrwanbg
 Tags: video, embed, youtube, vimeo, shortcode
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.4.25
 License: GPL-2.0-or-later
@@ -148,6 +148,7 @@ The plugin does not send analytics or video data to Kashida. Third-party players
 == Changelog ==
 
 = 1.4.25 =
+* Updated compatibility metadata for WordPress 7.2 and PHP 8.6 following compatibility verification.
 * Replaced short admin page identifiers with plugin-specific names.
 * Stopped registering the legacy short video post type and added a bounded migration that preserves existing video IDs and metadata.
 * Updated plugin and block version metadata for the corrected WordPress.org resubmission.
